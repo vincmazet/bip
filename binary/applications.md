@@ -5,7 +5,7 @@ The four morphological tools seen in @P:binary:mm are the elementary operations 
 In this section, we focus on some specific processings,
 others are given by [[Bloch 2005, chapter 6](#B:binary:Bloch2005)].
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 (P:binary:top-hat-transform)=
 ## Top-hat transform 
@@ -37,7 +37,7 @@ Example of a white and black top-hat transforms with a disk of radius 3 pixels a
 (the latter is visible in the bottom-right corner of the original image).
 :::
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 (P:binary:granulometry)=
 ## Granulometry
@@ -64,7 +64,7 @@ The original image and the corresponding openings by the successive structuring 
 The granulometry function.
 :::
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 (P:binary:hit-or-miss-transform)=
 ## Hit-or-miss transform
@@ -111,7 +111,7 @@ hence some white pixels in $I^\mathrm{c} \ominus E_2$.
 %   \end{pmatrix}
 % $$
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 (P:binary:skeleton)=
 ## Skeleton
@@ -144,7 +144,7 @@ Skeleton of the image $I$.
 
 % ## Thinning (amincissement), thickening (épaississement) -- besoin pour squeletteTwo new transformations are deduced from the all-or-nothing transformation:
 % 
-% The thinning of $X$ by the structuring element $T=(T_1,T_2)$ is defined by:
+% The thinning of $X$ by the structuring element $T=(T_1,T_2)$ is defined by: 
 % 
 % $$
 % X \circ T = X \ X \otimes T

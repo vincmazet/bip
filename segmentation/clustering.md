@@ -1,6 +1,6 @@
 # Clustering
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 ## Principle of clustering
 
@@ -23,7 +23,7 @@ In French, these methods are called *méthodes de classification*, although it w
 Clustering methods consists in defining groups of pixels.
 Therefore, all the pixels in the same group define a class in the segmented image.
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 ## The K-means algorithm
 
@@ -51,7 +51,7 @@ The K-means algorithm is given below.
 [A funny illustration of the K-means algorithm](https://allisonhorst.com/k-means-clustering).
 :::
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 ## Application on a toy example
 
@@ -90,7 +90,7 @@ The black dashed line represents the frontier between the centroids.
 | **Iteration 1** &nbsp; {span .badge}`STEP A`<br/>Assign the pixels to the closest outlier<br />![](figs/step-2A.svg) | **Iteration 2** &nbsp; {span .badge}`STEP B`<br />Update the centroid location<br />![](figs/step-2B.svg) |
 | **Iteration 1** &nbsp; {span .badge}`STEP A`<br/>Assign the pixels to the closest outlier<br />![](figs/step-3A.svg) | **Iteration 2** &nbsp; {span .badge}`STEP B`<br />Update the centroid location<br />![](figs/step-3B.svg) |
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 ## Application on a real image
 
@@ -104,7 +104,7 @@ Left: observation, center: $K=2$ classes, right: $K=4$ classes.
 Especially, the segmentation with $K=4$ classes identifies water, forest, artificial areas and meadows.
 :::
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% %
 
 ## Discussion
 
